@@ -64,7 +64,9 @@ export const ArticleParamsForm = ({
 
   return (
     <div ref={rootRef}>
-      <ArrowButton isOpen={isMenuOpen} onClick={handleToggleMenu} />
+      <div className="ArrowButton-module__container">
+        <ArrowButton isOpen={isMenuOpen} onClick={handleToggleMenu} />
+      </div>
       <aside
         className={clsx(styles.container, {
           [styles.container_open]: isMenuOpen,
